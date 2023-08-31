@@ -1,7 +1,3 @@
-**3. Label:**
-
-This section will provide usage examples and details about the `Label` class.
-
 # Label Control
 
 The `Label` control lets you display text in the console.
